@@ -88,88 +88,160 @@ function Projects() {
       </section>
 
 
-      {/* ========================= */}
-      {/* Featured Project */}
-      {/* ========================= */}
 
-      <section className="featured-project">
+{/* ========================= */}
+{/* Profile */}
+{/* ========================= */}
 
-        <div className="projects-container">
+<section className="featured-project">
 
-          <div className="section-heading">
-            <span>01 / FEATURED</span>
-            <h2>Current Mission</h2>
-          </div>
+  <div className="projects-container">
 
+    <div className="section-heading">
+      <span>01 / PROFILE</span>
+      <h2>About Me</h2>
+    </div>
 
-          <article className="featured-project__card">
+    <article className="featured-project__card">
 
-            <div className="featured-project__visual">
+      {/* Profile Illustration */}
 
-              <span className="featured-project__number">
-                01
-              </span>
+      <div className="featured-project__visual profile-visual">
 
-              <div className="featured-project__orb">
-                <div></div>
-              </div>
+        <span className="featured-project__number">
+          01
+        </span>
 
-            </div>
+        <img
+          src="/astronaut-profile.png"
+          alt="Cute astronaut illustration"
+          className="profile-astronaut"
+        />
 
+        <span className="profile-decoration profile-star">
+          ✦
+        </span>
 
-            <div className="featured-project__content">
+        <span className="profile-decoration profile-planet">
+          ✧
+        </span>
 
-              <span className="project-type">
-                Personal Web Project
-              </span>
-
-              <h3>
-                Rui Space Lab
-              </h3>
-
-              <p>
-                A personal digital space designed to bring together
-                my projects, daily records, travels, studies, goals,
-                and the moments that shape my life.
-              </p>
+      </div>
 
 
-              <div className="tech-stack">
+      {/* Profile Information */}
 
-                <span>React</span>
-                <span>JavaScript</span>
-                <span>CSS</span>
-                <span>Vite</span>
-                <span>GitHub Pages</span>
+      <div className="featured-project__content">
 
-              </div>
+        <div className="profile-top">
 
+          <span className="project-type">
+            SOFTWARE DEVELOPER · AUTOMOTIVE
+          </span>
 
-              <div className="project-actions">
-
-                <a href="#case-study">
-                  View Case Study
-                  <span>→</span>
-                </a>
-
-                <a
-                  href="https://github.com/"
-                  target="_blank"
-                  rel="noreferrer"
-                >
-                  GitHub
-                  <span>↗</span>
-                </a>
-
-              </div>
-
-            </div>
-
-          </article>
+          <span className="profile-status">
+            <i></i>
+            OPEN TO OPPORTUNITIES
+          </span>
 
         </div>
 
-      </section>
+
+        <h3>Rui</h3>
+
+        <p className="profile-description">
+          A software developer interested in automotive
+          technologies, engineering tools, and building
+          solutions that make development more efficient
+          and enjoyable.
+        </p>
+
+
+        {/* Basic Information */}
+
+        <div className="profile-info">
+
+          <div className="profile-info__item">
+            <span>⌘</span>
+            <div>
+              <small>Role</small>
+              <strong>Software Developer</strong>
+            </div>
+          </div>
+
+          <div className="profile-info__item">
+            <span>⌑</span>
+            <div>
+              <small>Domain</small>
+              <strong>Automotive Software</strong>
+            </div>
+          </div>
+
+        </div>
+
+
+        {/* Technical Skills */}
+
+        <div className="profile-skills">
+
+          <strong>Core Skills</strong>
+
+          <div className="tech-stack">
+            <span>C#</span>
+            <span>.NET</span>
+            <span>WPF</span>
+            <span>MVVM</span>
+            <span>CAN/FD</span>
+            <span>DoIP</span>
+            <span>UDS</span>
+            <span>Automotive Ethernet</span>
+          </div>
+
+        </div>
+
+
+        {/* Profile Navigation */}
+
+        <div className="profile-links">
+
+          <a href="#experience">
+            <span className="profile-link-icon">▣</span>
+            <strong>Experience</strong>
+            <small>Work History</small>
+            <b>→</b>
+          </a>
+
+          <a href="#education">
+            <span className="profile-link-icon">◇</span>
+            <strong>Education</strong>
+            <small>Degree & Certification</small>
+            <b>→</b>
+          </a>
+
+          <a href="#goals">
+            <span className="profile-link-icon">◎</span>
+            <strong>Goals</strong>
+            <small>Career & Interests</small>
+            <b>→</b>
+          </a>
+
+          <a href="#contact">
+            <span className="profile-link-icon">✉</span>
+            <strong>Contact</strong>
+            <small>Get in Touch</small>
+            <b>→</b>
+          </a>
+
+        </div>
+
+      </div>
+
+    </article>
+
+  </div>
+
+</section>
+
 
 
       {/* ========================= */}
